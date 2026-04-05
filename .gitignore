@@ -1,0 +1,6 @@
+*.yaml
+*.bag
+*.db3
+.codex
+outdoor_run_100Hz_2020-12-27-17-12-19_ros2_bag/outdoor_run_100Hz_2020-12-27-17-12-19_ros2_bag.db3-journal
+.vscode/settings.json
